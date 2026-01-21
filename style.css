@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Обложка */
+#cover {
+  height: 100vh;
+  background: url('cover.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.cover-content h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.cover-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.scroll-hint {
+  font-size: 1rem;
+  opacity: 0.8;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(10px); }
+}
+
+/* Профиль / дневник */
+#profile {
+  min-height: 100vh;
+  background: #fdf6e3;
+  padding: 50px 20px;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease-out;
+}
+
+#profile.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.profile-content h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.profile-content h3 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.profile-content p, .profile-content li {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
