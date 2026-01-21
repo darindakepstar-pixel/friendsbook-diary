@@ -1,0 +1,18 @@
+body {
+  font-family: Georgia, serif;
+  background: #f9f8f6;
+  color: #1c1c1c;
+  margin: 0;
+  padding: 96px;
+  line-height: 1.6;
+}
+
+h1 {
+  font-weight: 400;
+  font-size: 42px;
+  margin-bottom: 16px;
+}
+
+section {
+  max-width: 720px;
+}
